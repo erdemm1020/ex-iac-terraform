@@ -20,7 +20,7 @@ resource "docker_container" "web" {
     external = 8080
   }
   upload {
-    content = "<h1>Bonjour IaC</h1>"
+    content = "<h1>Bonjour IaC, versoin 2</h1>"
     file    = "/usr/share/nginx/html/index.html"
   }
 }
